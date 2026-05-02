@@ -98,6 +98,9 @@ src/
 ```
 
 ---
+## UI
+<img width="665" height="637" alt="image" src="https://github.com/user-attachments/assets/8eb59805-9b7c-40af-a2a7-649da4cb91ab" />
+---
 
 ## 🚦 Getting Started
 
