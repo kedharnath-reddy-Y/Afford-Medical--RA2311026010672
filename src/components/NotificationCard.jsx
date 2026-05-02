@@ -1,14 +1,14 @@
 import { Box, Paper, Typography, Chip, LinearProgress } from '@mui/material';
 import { motion } from 'framer-motion';
-import PersonIcon from '@mui/icons-material/Person';
-import ShowChartIcon from '@mui/icons-material/ShowChart';
-import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
+import Person from '@mui/icons-material/Person';
+import ShowChart from '@mui/icons-material/ShowChart';
+import Event from '@mui/icons-material/Event';
 import logger from '../utils/logger';
 
 const TYPE_MAP = {
-  Placement: { icon: <PersonIcon sx={{ fontSize: 14 }} />, color: '#f43f5e', bg: 'rgba(244,63,94,0.08)', border: 'rgba(244,63,94,0.15)' },
-  Result:    { icon: <ShowChartIcon sx={{ fontSize: 14 }} />, color: '#f59e0b', bg: 'rgba(245,158,11,0.08)', border: 'rgba(245,158,11,0.15)' },
-  Event:     { icon: <CalendarMonthIcon sx={{ fontSize: 14 }} />, color: '#06b6d4', bg: 'rgba(6,182,212,0.08)', border: 'rgba(6,182,212,0.15)' },
+  Placement: { icon: <Person sx={{ fontSize: 14 }} />, color: '#f43f5e', bg: 'rgba(244,63,94,0.08)', border: 'rgba(244,63,94,0.15)' },
+  Result:    { icon: <ShowChart sx={{ fontSize: 14 }} />, color: '#f59e0b', bg: 'rgba(245,158,11,0.08)', border: 'rgba(245,158,11,0.15)' },
+  Event:     { icon: <Event sx={{ fontSize: 14 }} />, color: '#06b6d4', bg: 'rgba(6,182,212,0.08)', border: 'rgba(6,182,212,0.15)' },
 };
 
 function formatTime(ts) {

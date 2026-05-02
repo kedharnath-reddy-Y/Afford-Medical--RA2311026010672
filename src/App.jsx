@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
 import { Box, Typography, Button, Skeleton, Container } from '@mui/material';
 import { motion, AnimatePresence } from 'framer-motion';
-import ErrorOutlineIcon from '@mui/icons-material/ErrorOutline';
-import NotificationsNoneIcon from '@mui/icons-material/NotificationsNone';
-import RefreshIcon from '@mui/icons-material/Refresh';
-import FiberManualRecordIcon from '@mui/icons-material/FiberManualRecord';
+import Error from '@mui/icons-material/Error';
+import NotificationsNone from '@mui/icons-material/NotificationsNone';
+import Refresh from '@mui/icons-material/Refresh';
+import Circle from '@mui/icons-material/Circle';
 import Header from './components/Header';
 import StatsBar from './components/StatsBar';
 import Controls from './components/Controls';
@@ -43,7 +43,7 @@ export default function App() {
               { label: 'Event', color: '#06b6d4' },
             ].map(l => (
               <Box key={l.label} sx={{ display: 'flex', alignItems: 'center', gap: 0.6 }}>
-                <FiberManualRecordIcon sx={{ fontSize: 7, color: l.color }} />
+                <Circle sx={{ fontSize: 7, color: l.color }} />
                 <Typography sx={{ fontSize: '0.65rem', color: 'text.disabled' }}>{l.label}</Typography>
               </Box>
             ))}
@@ -65,11 +65,11 @@ export default function App() {
         <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35 }}>
           <Box id="error-state" sx={{ textAlign: 'center', py: 6, px: 3, bgcolor: '#111827', border: '1px solid rgba(244,63,94,0.12)', borderRadius: '16px' }}>
             <Box sx={{ width: 56, height: 56, mx: 'auto', mb: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '16px', bgcolor: 'rgba(244,63,94,0.08)', color: 'error.main' }}>
-              <ErrorOutlineIcon sx={{ fontSize: 28 }} />
+              <Error sx={{ fontSize: 28 }} />
             </Box>
             <Typography sx={{ fontSize: '1.05rem', fontWeight: 600, mb: 0.75 }}>Unable to Load Notifications</Typography>
             <Typography sx={{ fontSize: '0.82rem', color: 'text.disabled', mb: 2.5, maxWidth: 360, mx: 'auto' }}>{error}</Typography>
-            <Button variant="outlined" color="error" size="small" startIcon={<RefreshIcon />} onClick={handleRefresh} sx={{ fontWeight: 600, fontSize: '0.8rem' }}>
+            <Button variant="outlined" color="error" size="small" startIcon={<Refresh />} onClick={handleRefresh} sx={{ fontWeight: 600, fontSize: '0.8rem' }}>
               Try Again
             </Button>
           </Box>
@@ -81,7 +81,7 @@ export default function App() {
         <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }}>
           <Box id="empty-state" sx={{ textAlign: 'center', py: 7 }}>
             <Box sx={{ width: 56, height: 56, mx: 'auto', mb: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '16px', bgcolor: 'rgba(99,102,241,0.08)', color: 'primary.light' }}>
-              <NotificationsNoneIcon sx={{ fontSize: 28 }} />
+              <NotificationsNone sx={{ fontSize: 28 }} />
             </Box>
             <Typography sx={{ fontSize: '1.05rem', fontWeight: 600, color: 'text.secondary', mb: 0.5 }}>No Notifications Yet</Typography>
             <Typography sx={{ fontSize: '0.82rem', color: 'text.disabled' }}>Priority inbox is clear.</Typography>

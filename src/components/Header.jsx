@@ -1,7 +1,7 @@
 import { Box, Typography } from '@mui/material';
 import { motion } from 'framer-motion';
-import NotificationsActiveIcon from '@mui/icons-material/NotificationsActive';
-import FiberManualRecordIcon from '@mui/icons-material/FiberManualRecord';
+import NotificationsActive from '@mui/icons-material/NotificationsActive';
+import Circle from '@mui/icons-material/Circle';
 
 export default function Header() {
   return (
@@ -45,7 +45,7 @@ export default function Header() {
               },
             }}
           >
-            <NotificationsActiveIcon sx={{ fontSize: 24 }} />
+            <NotificationsActive sx={{ fontSize: 24 }} />
           </Box>
           <Box>
             <Typography
@@ -88,7 +88,7 @@ export default function Header() {
               animate={{ opacity: [1, 0.4, 1], scale: [1, 1.3, 1] }}
               transition={{ duration: 2, repeat: Infinity }}
             >
-              <FiberManualRecordIcon sx={{ fontSize: 8, color: 'success.main' }} />
+              <Circle sx={{ fontSize: 8, color: 'success.main' }} />
             </motion.div>
             <Typography sx={{ fontSize: '0.65rem', fontWeight: 800, color: 'success.main', letterSpacing: '1.5px' }}>
               LIVE

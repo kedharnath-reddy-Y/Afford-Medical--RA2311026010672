@@ -1,15 +1,15 @@
 import { Box, Paper, Typography } from '@mui/material';
 import { motion } from 'framer-motion';
-import GridViewRoundedIcon from '@mui/icons-material/GridViewRounded';
-import PersonIcon from '@mui/icons-material/Person';
-import ShowChartIcon from '@mui/icons-material/ShowChart';
-import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
+import Apps from '@mui/icons-material/Apps';
+import Person from '@mui/icons-material/Person';
+import ShowChart from '@mui/icons-material/ShowChart';
+import Event from '@mui/icons-material/Event';
 
 const cards = [
-  { key: 'total', label: 'Total', icon: GridViewRoundedIcon, color: '#6366f1', bg: 'rgba(99,102,241,0.08)' },
-  { key: 'Placement', label: 'Placement', icon: PersonIcon, color: '#f43f5e', bg: 'rgba(244,63,94,0.08)' },
-  { key: 'Result', label: 'Result', icon: ShowChartIcon, color: '#f59e0b', bg: 'rgba(245,158,11,0.08)' },
-  { key: 'Event', label: 'Event', icon: CalendarMonthIcon, color: '#06b6d4', bg: 'rgba(6,182,212,0.08)' },
+  { key: 'total', label: 'Total', icon: Apps, color: '#6366f1', bg: 'rgba(99,102,241,0.08)' },
+  { key: 'Placement', label: 'Placement', icon: Person, color: '#f43f5e', bg: 'rgba(244,63,94,0.08)' },
+  { key: 'Result', label: 'Result', icon: ShowChart, color: '#f59e0b', bg: 'rgba(245,158,11,0.08)' },
+  { key: 'Event', label: 'Event', icon: Event, color: '#06b6d4', bg: 'rgba(6,182,212,0.08)' },
 ];
 
 const containerVariants = {

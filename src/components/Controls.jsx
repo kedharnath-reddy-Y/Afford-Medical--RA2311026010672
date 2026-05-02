@@ -1,7 +1,7 @@
 import { Box, Paper, Typography, Button, ToggleButtonGroup, ToggleButton } from '@mui/material';
 import { motion } from 'framer-motion';
-import RefreshIcon from '@mui/icons-material/Refresh';
-import AccessTimeIcon from '@mui/icons-material/AccessTime';
+import Refresh from '@mui/icons-material/Refresh';
+import AccessTime from '@mui/icons-material/AccessTime';
 
 const OPTIONS = [5, 10, 15, 20, 25, 50];
 
@@ -52,7 +52,7 @@ export default function Controls({ topN, onTopNChange, onRefresh, lastFetched, l
         {/* Right — Sync info + refresh */}
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.7 }}>
-            <AccessTimeIcon sx={{ fontSize: 14, color: 'text.disabled' }} />
+            <AccessTime sx={{ fontSize: 14, color: 'text.disabled' }} />
             <Typography variant="caption" sx={{ color: 'text.disabled' }}>{time}</Typography>
           </Box>
           <Button
@@ -63,7 +63,7 @@ export default function Controls({ topN, onTopNChange, onRefresh, lastFetched, l
             disabled={loading}
             startIcon={
               <motion.div animate={loading ? { rotate: 360 } : {}} transition={{ duration: 0.8, repeat: loading ? Infinity : 0, ease: 'linear' }}>
-                <RefreshIcon sx={{ fontSize: 16 }} />
+                <Refresh sx={{ fontSize: 16 }} />
               </motion.div>
             }
             sx={{
